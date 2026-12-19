@@ -1,9 +1,9 @@
 cask "emufleet" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.0"
-  sha256 arm:   "55a0609c45ecf8eaa47f94090ae43e4560d849d4a946bc13a9ddf48323567537",
-         intel: "0c97f08a0249fa96d0da07453ebdbc597b35b17d4e62ae9760849844a78e6f5e"
+  version "0.2.0"
+  sha256 arm:   "999b2fd50995f159c8c098bc6e1879afcfe0321ccc084aaed2c3c4dfe3d74476",
+         intel: "af14d15853edf53f3b42b80a3b5afd1fb47d47f2014b3fef774bf59eca55379f"
 
   url "https://github.com/loruorg/emufleet/releases/download/v#{version}/EmuFleet_#{version}_#{arch}.dmg"
   name "EmuFleet"
