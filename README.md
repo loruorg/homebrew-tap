@@ -1,7 +1,11 @@
-# loruorg/homebrew-tap
+# EmuFleet for Homebrew
 
 ```sh
 brew install --cask loruorg/tap/emufleet
 ```
 
-The release workflow of each app updates its cask.
+[EmuFleet](https://github.com/loruorg/emufleet) installs the Android SDK and
+runs Android virtual devices from one window.
+
+A workflow checks the latest EmuFleet release every 3 hours and updates
+`Casks/emufleet.rb`. EmuFleet also updates itself.
