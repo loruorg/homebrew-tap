@@ -1,9 +1,9 @@
 cask "emufleet" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.2.0"
-  sha256 arm:   "999b2fd50995f159c8c098bc6e1879afcfe0321ccc084aaed2c3c4dfe3d74476",
-         intel: "af14d15853edf53f3b42b80a3b5afd1fb47d47f2014b3fef774bf59eca55379f"
+  version "0.3.0"
+  sha256 arm:   "f844166eacc64ed5ba2aa4fc67e4722c49d10f61395befef59099184de047022",
+         intel: "1787b396b3241afce44da33a0912b263999b9b42be3c8b0a57809deadea7205d"
 
   url "https://github.com/loruorg/emufleet/releases/download/v#{version}/EmuFleet_#{version}_#{arch}.dmg"
   name "EmuFleet"
@@ -20,6 +20,7 @@ cask "emufleet" do
 
   app "EmuFleet.app"
   binary "#{appdir}/EmuFleet.app/Contents/MacOS/emufleet-mcp"
+  binary "#{appdir}/EmuFleet.app/Contents/MacOS/emufleet-mcp", target: "emufleet"
 
   zap trash: [
     "~/Library/Application Support/com.emufleet.desktop",
