@@ -4,7 +4,7 @@
 //
 // Standard library only. Exits 0 when the formula already matches.
 
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 
 const RELEASES = "https://github.com/loruorg/mcpd/releases";
@@ -98,6 +98,7 @@ async function main() {
     console.log(`Formula/mcpd.rb is current at ${version}.`);
     return;
   }
+  await mkdir(new URL(".", FORMULA), { recursive: true });
   await writeFile(FORMULA, formula);
   console.log(`Formula/mcpd.rb now names ${version}.`);
 }
