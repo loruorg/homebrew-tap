@@ -55,6 +55,7 @@ jobs:
           name: formula
           path: new
       - run: |
+          mkdir -p "$(brew --repository loruorg/tap)/Formula"
           cp new/mcpd.rb "$(brew --repository loruorg/tap)/Formula/mcpd.rb"
           brew trust loruorg/tap || true
           brew audit --strict loruorg/tap/mcpd
